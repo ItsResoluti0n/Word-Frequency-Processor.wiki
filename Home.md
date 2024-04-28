@@ -12,4 +12,4 @@ A tool you can use to get each unique word in a given text and rank them. Mainly
 # **Install Instructions**
 [Download The Program Here](https://github.com/ItsResoluti0n/Word-Frequency-Processor/blob/master/WordFrequencyProcessor.zip?dl=1)
 
-Download the zip file and unzip. Then you can run the run.bat file. Have fun using this program!
+Click the above link then view raw. Download the zip file and unzip. Then you can run the run.bat file. Have fun using this program!
