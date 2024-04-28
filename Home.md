@@ -10,5 +10,6 @@ A tool you can use to get each unique word in a given text and rank them. Mainly
 * Estimate how much of a given text you know (in percentage). This does not take into account whether a word is repeated or not to give an indicator of how often you will come across a word you don't know
 
 # **Install Instructions**
-[Download WordFrequencyProcessor.zip](folder_URL?dl=1)
+[Download The Program Here](WordFrequencyProcessor.zip?dl=1)
+
 Download the zip file and unzip. Then you can run the run.bat file. Have fun using this program!
